@@ -12,59 +12,53 @@ mode AUTO: akun=1 menu=Claim Daily, Auto All Tasks, Verify Single Task, Watch An
 
 
 ===== [1/1] Nafasya =====
-[1]Nafasya     |17:08:34 | 01-12-2026| login OK @nafasyalarasati | score=3700 rank=2159
-[1]Nafasya     |17:08:34 | 01-12-2026| serverTime=2026-12-01T17:08:34.000Z local=2026-12-01T17:08:34.699Z
+[1]Nafasya     |18:56:26 | 02-12-2026| login OK @nafasyalarasati | score=3840 rank=2062
+[1]Nafasya     |18:56:26 | 02-12-2026| serverTime=2026-12-02T18:56:26.000Z local=2026-12-02T18:56:26.560Z
 --> [1]Nafasya menjalankan: Claim Daily
-[1]Nafasya     |17:08:35 | 01-12-2026| daily: OK +10 poin score=3710
---> [1]Nafasya menjalankan: Auto All Tasks (13 pending)
-[1]Nafasya     |17:08:36 | 01-12-2026| [1/13] 11cf68b8 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"11cf68b8-394e-4194-adb7-46365ff4b5f5","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212770060208830 | proof=https://x.com/nafasyalarasati/status/2127811513208935386
-[1]Nafasya     |17:08:36 | 01-12-2026| delay 10s...
-[1]Nafasya     |17:08:48 | 01-12-2026| [2/13] 826c8d44 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"11cf68b8-394e-4194-adb7-46365ff4b5f5","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212770060208830 | proof=https://x.com/nafasyalarasati/status/2127811836339123953
-[1]Nafasya     |17:08:48 | 01-12-2026| delay 10s...
-[1]Nafasya     |17:08:59 | 01-12-2026| [3/13] 72965619 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"11cf68b8-394e-4194-adb7-46365ff4b5f5","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212770060208830 | proof=https://x.com/nafasyalarasati/status/2127811765934408082
-[1]Nafasya     |17:08:59 | 01-12-2026| delay 10s...
-[1]Nafasya     |17:09:11 | 01-12-2026| [4/13] 8d0673cc (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"11cf68b8-394e-4194-adb7-46365ff4b5f5","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212770060208830 | proof=https://x.com/nafasyalarasati/status/2127811667328662689
-[1]Nafasya     |17:09:11 | 01-12-2026| delay 10s...
-[1]Nafasya     |17:09:22 | 01-12-2026| [5/13] 4a551cbc (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"11cf68b8-394e-4194-adb7-46365ff4b5f5","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212770060208830 | proof=https://x.com/nafasyalarasati/status/2127812052255209271
-[1]Nafasya     |17:09:22 | 01-12-2026| delay 10s...
-[1]Nafasya     |17:09:33 | 01-12-2026| [6/13] 8ce4ff00 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"11cf68b8-394e-4194-adb7-46365ff4b5f5","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212770060208830 | proof=https://x.com/nafasyalarasati/status/2127811767812557458
-[1]Nafasya     |17:09:33 | 01-12-2026| delay 10s...
-[1]Nafasya     |17:09:45 | 01-12-2026| [7/13] dff7095a (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"11cf68b8-394e-4194-adb7-46365ff4b5f5","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212770060208830 | proof=https://x.com/nafasyalarasati/status/2127811973596320087
-[1]Nafasya     |17:09:45 | 01-12-2026| delay 10s...
-[1]Nafasya     |17:09:56 | 01-12-2026| [8/13] b894c6c0 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"11cf68b8-394e-4194-adb7-46365ff4b5f5","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212770060208830 | proof=https://x.com/nafasyalarasati/status/2127812113484813302
-[1]Nafasya     |17:09:56 | 01-12-2026| delay 10s...
-[1]Nafasya     |17:10:07 | 01-12-2026| [9/13] a77eaf84 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"11cf68b8-394e-4194-adb7-46365ff4b5f5","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212770060208830 | proof=https://x.com/nafasyalarasati/status/2127812042917086831
-[1]Nafasya     |17:10:07 | 01-12-2026| delay 10s...
-[1]Nafasya     |17:10:19 | 01-12-2026| [10/13] 1a6f7aeb (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"11cf68b8-394e-4194-adb7-46365ff4b5f5","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212770060208830 | proof=https://x.com/nafasyalarasati/status/2127812233152902649
-[1]Nafasya     |17:10:19 | 01-12-2026| delay 10s...
-[1]Nafasya     |17:10:30 | 01-12-2026| [11/13] fefd4300 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"11cf68b8-394e-4194-adb7-46365ff4b5f5","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212770060208830 | proof=https://x.com/nafasyalarasati/status/2127812323095625779
-[1]Nafasya     |17:10:30 | 01-12-2026| delay 10s...
-[1]Nafasya     |17:10:41 | 01-12-2026| [12/13] cf66ed7b (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"11cf68b8-394e-4194-adb7-46365ff4b5f5","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212770060208830 | proof=https://x.com/nafasyalarasati/status/2127812144689045405
-[1]Nafasya     |17:10:41 | 01-12-2026| delay 10s...
-[1]Nafasya     |17:10:52 | 01-12-2026| [13/13] 9e2b4046 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"11cf68b8-394e-4194-adb7-46365ff4b5f5","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212770060208830 | proof=https://x.com/nafasyalarasati/status/2127812203721243577
-[1]Nafasya     |17:10:52 | 01-12-2026| mode auto: verify 1 task pertama (pakai --limit N untuk atur, atau jalan interaktif untuk pilih).
-[1]Nafasya     |17:10:54 | 01-12-2026| [1/1] 11cf68b8 (reply) verify OK http=200 resp={"ok":true,"already":true,"points":10,"taskState":{"tasks":[{"id":"11cf68b8-394e-4194-adb7-46365ff4b5f5","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"2127700602088309 | proof=https://x.com/nafasyalarasati/status/2127812393323889168
+[1]Nafasya     |18:56:27 | 02-12-2026| daily: OK +10 poin score=3850
+--> [1]Nafasya menjalankan: Auto All Tasks (10 pending)
+[1]Nafasya     |18:56:29 | 02-12-2026| [1/10] 4826a2ce (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4826a2ce-26bb-4546-acd2-a0193ecc6f15","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212819890715514 | proof=https://x.com/nafasyalarasati/status/2128201093107547489
+[1]Nafasya     |18:56:29 | 02-12-2026| delay 10s...
+[1]Nafasya     |18:56:40 | 02-12-2026| [2/10] 19e0cd6e (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4826a2ce-26bb-4546-acd2-a0193ecc6f15","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212819890715514 | proof=https://x.com/nafasyalarasati/status/2128201169162304467
+[1]Nafasya     |18:56:40 | 02-12-2026| delay 10s...
+[1]Nafasya     |18:56:51 | 02-12-2026| [3/10] d0bee7be (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4826a2ce-26bb-4546-acd2-a0193ecc6f15","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212819890715514 | proof=https://x.com/nafasyalarasati/status/2128201176476254099
+[1]Nafasya     |18:56:51 | 02-12-2026| delay 10s...
+[1]Nafasya     |18:57:03 | 02-12-2026| [4/10] 4dbb399e (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4826a2ce-26bb-4546-acd2-a0193ecc6f15","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212819890715514 | proof=https://x.com/nafasyalarasati/status/2128201307416460918
+[1]Nafasya     |18:57:03 | 02-12-2026| delay 10s...
+[1]Nafasya     |18:57:14 | 02-12-2026| [5/10] 29889954 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4826a2ce-26bb-4546-acd2-a0193ecc6f15","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212819890715514 | proof=https://x.com/nafasyalarasati/status/2128201396075817334
+[1]Nafasya     |18:57:14 | 02-12-2026| delay 10s...
+[1]Nafasya     |18:57:25 | 02-12-2026| [6/10] ff371c30 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4826a2ce-26bb-4546-acd2-a0193ecc6f15","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212819890715514 | proof=https://x.com/nafasyalarasati/status/2128201409287182270
+[1]Nafasya     |18:57:25 | 02-12-2026| delay 10s...
+[1]Nafasya     |18:57:36 | 02-12-2026| [7/10] a885951c (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4826a2ce-26bb-4546-acd2-a0193ecc6f15","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212819890715514 | proof=https://x.com/nafasyalarasati/status/2128201439224224774
+[1]Nafasya     |18:57:36 | 02-12-2026| delay 10s...
+[1]Nafasya     |18:57:48 | 02-12-2026| [8/10] 00f2659d (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4826a2ce-26bb-4546-acd2-a0193ecc6f15","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212819890715514 | proof=https://x.com/nafasyalarasati/status/2128201659352885215
+[1]Nafasya     |18:57:48 | 02-12-2026| delay 10s...
+[1]Nafasya     |18:57:59 | 02-12-2026| [9/10] dffe85e8 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4826a2ce-26bb-4546-acd2-a0193ecc6f15","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212819890715514 | proof=https://x.com/nafasyalarasati/status/2128201743927038187
+[1]Nafasya     |18:57:59 | 02-12-2026| delay 10s...
+[1]Nafasya     |18:58:10 | 02-12-2026| [10/10] 38886cc5 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4826a2ce-26bb-4546-acd2-a0193ecc6f15","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212819890715514 | proof=https://x.com/nafasyalarasati/status/2128201771128880595
+[1]Nafasya     |18:58:10 | 02-12-2026| mode auto: verify 1 task pertama (pakai --limit N untuk atur, atau jalan interaktif untuk pilih).
+[1]Nafasya     |18:58:11 | 02-12-2026| [1/1] 4826a2ce (reply) verify OK http=200 resp={"ok":true,"already":true,"points":10,"taskState":{"tasks":[{"id":"4826a2ce-26bb-4546-acd2-a0193ecc6f15","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"2128198907155145 | proof=https://x.com/nafasyalarasati/status/2128201554658373872
 --> [1]Nafasya menjalankan: Watch Anime
-[1]Nafasya     |17:10:54 | 01-12-2026| watch: semua video sudah completed
+[1]Nafasya     |18:58:12 | 02-12-2026| watch: semua video sudah completed
 --> [1]Nafasya menjalankan: Read Article
-[1]Nafasya     |17:10:55 | 01-12-2026| news: 35/35 artikel selesai dibaca
-[1]Nafasya     |17:10:55 | 01-12-2026| mint eligibility: {"userId":"1748155289524903936","wallet":{"state":"registered","ready":true},"youtube":{"url":"https://www.youtube.com/@nafasyalarasati","status":"submitted","revision":"9f9b316d-7c53-47a9-b088-bf291a
-[1]Nafasya     |17:10:55 | 01-12-2026| news: semua artikel sudah dibaca
+[1]Nafasya     |18:58:12 | 02-12-2026| news: 35/35 artikel selesai dibaca
+[1]Nafasya     |18:58:13 | 02-12-2026| mint eligibility: {"userId":"1748155289524903936","wallet":{"state":"registered","ready":true},"youtube":{"url":"https://www.youtube.com/@nafasyalarasati","status":"submitted","revision":"9f9b316d-7c53-47a9-b088-bf291a
+[1]Nafasya     |18:58:13 | 02-12-2026| news: semua artikel sudah dibaca
 --> [1]Nafasya menjalankan: Quiz Anime
 --> [1]Nafasya menjalankan: Music Missions (realtime, bisa lama!)
-[1]Nafasya     |17:10:57 | 01-12-2026| music: kedua misi sudah tercapai, stop
-[1]Nafasya     |17:10:57 | 01-12-2026| mission music-listens-10: sudah diklaim
-[1]Nafasya     |17:10:57 | 01-12-2026| mission music-minutes-30: sudah diklaim
-[1]Nafasya     |17:10:57 | 01-12-2026| mission anime-completed-3: sudah diklaim
+[1]Nafasya     |18:58:14 | 02-12-2026| music: kedua misi sudah tercapai, stop
+[1]Nafasya     |18:58:14 | 02-12-2026| mission music-listens-10: sudah diklaim
+[1]Nafasya     |18:58:14 | 02-12-2026| mission music-minutes-30: sudah diklaim
+[1]Nafasya     |18:58:14 | 02-12-2026| mission anime-completed-3: sudah diklaim
 --> [1]Nafasya menjalankan: Claim Missions
-[1]Nafasya     |17:10:57 | 01-12-2026| mission music-listens-10: sudah diklaim
-[1]Nafasya     |17:10:57 | 01-12-2026| mission music-minutes-30: sudah diklaim
-[1]Nafasya     |17:10:57 | 01-12-2026| mission anime-completed-3: sudah diklaim
+[1]Nafasya     |18:58:14 | 02-12-2026| mission music-listens-10: sudah diklaim
+[1]Nafasya     |18:58:14 | 02-12-2026| mission music-minutes-30: sudah diklaim
+[1]Nafasya     |18:58:14 | 02-12-2026| mission anime-completed-3: sudah diklaim
 --> [1]Nafasya menjalankan: Check Eligibility
 
 --- eligibility [1]Nafasya ---
-  @nafasyalarasati | score=3700 rank=2159
-  tasks    [########------------] 9/22
+  @nafasyalarasati | score=3840 rank=2062
+  tasks    [##########----------] 11/21
   mission  music-listens-10:      claimed
   mission  music-minutes-30:      claimed
   mission  anime-completed-3:     claimed
@@ -75,17 +69,17 @@ mode AUTO: akun=1 menu=Claim Daily, Auto All Tasks, Verify Single Task, Watch An
   mint: requirementsMet=false mintOpen=false discord=true
 
 --> [1]Nafasya menjalankan: Read Manga
-[1]Nafasya     |17:10:59 | 01-12-2026| manga: 0/13 chapter belum completed
+[1]Nafasya     |18:58:16 | 02-12-2026| manga: 0/13 chapter belum completed
 --> [1]Nafasya menjalankan: Get Gift
-[1]Nafasya     |17:11:00 | 01-12-2026| gift: 3/12 belum diterima
-[1]Nafasya     |17:11:01 | 01-12-2026| gift room-oshii-birthday-cake-20261202: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
-[1]Nafasya     |17:11:03 | 01-12-2026| gift room-hologram-projector-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
-[1]Nafasya     |17:11:06 | 01-12-2026| gift room-oshii-bottle-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Nafasya     |18:58:18 | 02-12-2026| gift: 3/12 belum diterima
+[1]Nafasya     |18:58:18 | 02-12-2026| gift room-oshii-birthday-cake-20261202: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Nafasya     |18:58:21 | 02-12-2026| gift room-hologram-projector-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Nafasya     |18:58:23 | 02-12-2026| gift room-oshii-bottle-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
 --> [1]Nafasya menjalankan: Setup Profile
-[1]Nafasya     |17:11:08 | 01-12-2026| profile: bio="https://x.com/nafasyalarasati" fav=oshi rewardAt=1791706635
-[1]Nafasya     |17:11:08 | 01-12-2026| profile: bonus sudah diklaim, skip
+[1]Nafasya     |18:58:26 | 02-12-2026| profile: bio="https://x.com/nafasyalarasati" fav=oshi rewardAt=1791706635
+[1]Nafasya     |18:58:26 | 02-12-2026| profile: bonus sudah diklaim, skip
 --> [1]Nafasya menjalankan: Bind Wallet
-[1]Nafasya     |17:11:09 | 01-12-2026| wallet: sudah terikat B9bws1vvTN... (solana)
+[1]Nafasya     |18:58:26 | 02-12-2026| wallet: sudah terikat B9bws1vvTN... (solana)
 
 == RINGKASAN ==
-- Nafasya: daily=claimed | tasks OK 14/14 | misi klaim 0 (+0pt) | kuis benar 0 (+0pt) | watch 0/0 completed | musik 0 trek ~0s | artikel 0 dibaca | manga 0/13 completed | gift 0/12 diterima | profile - | wallet bound | mint req=false open=false
+- Nafasya: daily=claimed | tasks OK 11/11 | misi klaim 0 (+0pt) | kuis benar 0 (+0pt) | watch 0/0 completed | musik 0 trek ~0s | artikel 0 dibaca | manga 0/13 completed | gift 0/12 diterima | profile - | wallet bound | mint req=false open=false
